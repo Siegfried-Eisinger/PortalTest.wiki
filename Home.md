@@ -1052,7 +1052,8 @@ set of simulation cases which are run in a sequence to
   <a href="#figuregroup_A6CB979E50144F83B81E797A8B631A37" id="xref_F35AF323F9204B95AE6C9C91611C9E1A">Figure 2-1</a>, together with the
   general assurance activities, denoted as qualification, verification and
   validation. 
-</p> <img src="images/1190300773B148FFAAC7D30EA5F173FD_fig.Reality_Concept_Model_.svg" alt=" Relationship between&#10;  reality, conceptual model and simulation model, together with verification and&#10;  validation activities. Based on (Schlesinger,&#10;  1979), see &#10;  " id="figuregroup_A6CB979E50144F83B81E797A8B631A37"> Relationship between
+</p> 
+<img src="images/1190300773B148FFAAC7D30EA5F173FD_fig.Reality_Concept_Model_.svg" alt=" Relationship between&#10;  reality, conceptual model and simulation model, together with verification and&#10;  validation activities. Based on (Schlesinger,&#10;  1979), see &#10;  " id="figuregroup_A6CB979E50144F83B81E797A8B631A37"> Relationship between
   reality, conceptual model and simulation model, together with verification and
   validation activities. Based on (Schlesinger,
   1979), see 
